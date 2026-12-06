@@ -194,21 +194,21 @@ for _ru,_en,_ka in _UI:pair(_ru,_en,_ka)
 for _ru,_en,_ka in [('Всё для вас','Everything for you','ყველაფერი თქვენთვის'),('Ваш новый ритуал','Your new ritual','თქვენი ახალი რიტუალი'),('Лица Say Yes','The faces of Say Yes','Say Yes-ის სახეები')]:pair(_ru,_en,_ka)
 
 for _ru,_en,_ka in [
- ('Анонимно владельцу','Anonymous message to the owner','ანონიმური შეტყობინება მფლობელს'),
- ('Напишите, что понравилось или что стоит улучшить. Имя, телефон и адрес мы не спрашиваем и не сохраняем. Сообщение прочитает только владелица.','Tell us what you liked or what we could improve. We do not ask for or keep your name, phone or address. Only the owner will read your message.','დაწერეთ, რა მოგეწონათ ან რა შეიძლება გავაუმჯობესოთ. სახელს, ტელეფონს და მისამართს არ ვითხოვთ და არ ვინახავთ. შეტყობინებას მხოლოდ მფლობელი წაიკითხავს.'),
+ ('Анонимно','Anonymously','ანონიმურად'),
+ ('Напишите, что понравилось или что стоит улучшить. Имя, телефон и адрес мы не спрашиваем и не сохраняем. Сообщение прочитает только основатель студии Ирина.','Tell us what you liked or what we could improve. We do not ask for or keep your name, phone or address. Only Irina, the studio founder, will read your message.','დაწერეთ, რა მოგეწონათ ან რა შეიძლება გავაუმჯობესოთ. სახელს, ტელეფონს და მისამართს არ ვითხოვთ და არ ვინახავთ. შეტყობინებას მხოლოდ სტუდიის დამფუძნებელი ირინა წაიკითხავს.'),
  ('О чём сообщение','What is it about','რას ეხება შეტყობინება'),
  ('Идея','Idea','იდეა'),('Сервис','Service','სერვისი'),('Спасибо','Thank you','მადლობა'),('Другое','Other','სხვა'),
  ('Ваше сообщение','Your message','თქვენი შეტყობინება'),
  ('Отправить анонимно','Send anonymously','ანონიმურად გაგზავნა'),
  ('Если хотите получить ответ, оставьте контакт в тексте сообщения. Это ваш выбор.','If you would like a reply, leave your contact in the message. That is your choice.','თუ პასუხი გსურთ, დატოვეთ საკონტაქტო ინფორმაცია შეტყობინების ტექსტში. ეს თქვენი არჩევანია.'),
  ('Спасибо!','Thank you!','მადლობა!'),
- ('Сообщение отправлено владельцу. Оно анонимное.','Your message has been sent to the owner. It is anonymous.','შეტყობინება მფლობელს გაეგზავნა. ის ანონიმურია.'),
+ ('Сообщение отправлено основателю студии Ирине. Оно анонимное.','Your message has been sent to Irina, the studio founder. It is anonymous.','შეტყობინება სტუდიის დამფუძნებელ ირინას გაეგზავნა. ის ანონიმურია.'),
  ('Напишите хотя бы пару предложений.','Please write at least a couple of sentences.','დაწერეთ მინიმუმ რამდენიმე წინადადება.'),
  ('Отправляем…','Sending…','იგზავნება…'),
  ('Не получилось отправить. Попробуйте ещё раз чуть позже.','Could not send. Please try again a little later.','გაგზავნა ვერ მოხერხდა. სცადეთ ცოტა ხანში.'),
 ]:pair(_ru,_en,_ka)
 
-pair('Оставить отзыв анонимно владелице','Leave an anonymous review for the owner','დატოვეთ ანონიმური შეფასება მფლობელისთვის')
+pair('Оставить отзыв анонимно','Leave an anonymous review','დატოვეთ ანონიმური შეფასება')
 
 # Reels block and new photo captions
 for _ru,_en,_ka in [
@@ -248,3 +248,16 @@ for _s in _json.load(open(ROOT/'services-crm.json',encoding='utf8')):
  for _g in _s['groups']:
   for _i in _g['items']:
    if _i['price']>0:pair(f"от {_i['price']} gel",f"from {_i['price']} gel",f"{_i['price']} gel-დან")
+
+pair('Будем рады','We would be glad','მოხარულები ვიქნებით')
+pair('с вами','to','თქვენთან')
+pair('познакомиться.','meet you.','გაგიცნობთ.')
+pair('От основателя','From the founder','დამფუძნებლისგან')
+pair('Навигация в подвале','Footer navigation','ნავიგაცია ფუტერში')
+pair('Записаться онлайн','Book online','ონლაინ ჩაწერა')
+
+pair('Подарочный','Gift','სასაჩუქრე')
+pair('сертификат.','card.','სერტიფიკატი.')
+pair('Идеальная идея подарка: сертификат Say Yes для себя или для близких.','The perfect gift idea: a Say Yes gift certificate, for yourself or your loved ones.','იდეალური საჩუქარი: Say Yes-ის სასაჩუქრე სერტიფიკატი საკუთარი თავისთვის ან საყვარელი ადამიანებისთვის.')
+pair('Можно оформить онлайн или в студии. Им можно оплатить не только услуги, но и подарки, уход за волосами и напитки в нашем баре.','Available online or in our studio. It can be used not only for services, but also for gifts, hair care products and drinks at our bar.','შეგიძლიათ შეიძინოთ ონლაინ ან ჩვენს სტუდიაში. მისით შეიძლება არა მხოლოდ მომსახურების, არამედ საჩუქრების, თმის მოვლის საშუალებებისა და ბარის სასმელების გადახდაც.')
+pair('Заказать сертификат','Order a gift card','სერტიფიკატის შეკვეთა')

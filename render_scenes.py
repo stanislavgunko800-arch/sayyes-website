@@ -22,7 +22,6 @@ def _find(name):
 SCENES=[
  ('coffee','<section id="coffee"','coffee','COFFEE & BAR','Take a pause.'),
  ('menu','<section id="menu"','menu','THE MENU','Что сегодня в меню?'),
- ('team','<section id="story"','team','THE TEAM','Лица Say Yes'),
  ('market','<section id="market"','market','MARKET','Take it home.'),
 ]
 

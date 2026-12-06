@@ -790,3 +790,57 @@ html[lang=ka] h1,html[lang=ka] h2,html[lang=ka] h3{text-transform:none;letter-sp
 .feature-list li.tag b{font-family:var(--cond)!important;font-size:30px!important;font-weight:700!important;color:var(--sand)!important;letter-spacing:.02em;min-width:2ch}
 .feature-list li.tag span{color:#fffaf2!important;font-family:var(--cond)!important;font-weight:600!important;font-size:clamp(17px,1.5vw,20px)!important;letter-spacing:.03em;text-transform:uppercase;line-height:1.25}
 @media(hover:hover){.feature-list li.tag:hover{border-bottom-color:var(--sand)!important}}
+
+/* ---------- founder block: big statement, like the reference ---------- */
+.founder{display:block!important;max-width:1180px;margin:0 auto}
+.founder-copy{max-width:none!important;padding:0!important}
+.founder-copy .eyebrow{display:block;margin-bottom:6px}
+.founder-copy h2{font-size:clamp(46px,8vw,120px)!important;margin:0 0 clamp(20px,3vw,36px)!important}
+.founder-copy blockquote{font-family:var(--cond)!important;font-style:normal!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.01em!important;font-size:clamp(24px,3.4vw,46px)!important;line-height:1.12!important;color:var(--ink);margin:0 0 28px!important;max-width:1000px}
+.founder-copy blockquote::before{content:'"'}.founder-copy blockquote::after{content:'"'}
+.founder-signature b{font-size:18px}.founder-signature span{color:var(--muted)}
+.founder-image{margin-top:clamp(28px,4vw,48px)!important;max-width:520px}
+.founder-image>span{display:none!important}
+html[lang=ka] .founder-copy blockquote{text-transform:none}
+
+/* gift certificate band */
+.gift-section{background:var(--rose);color:#fffaf2}
+.gift-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.gift-section .eyebrow{color:var(--sand)!important}
+.gift-section h2{color:#fffaf2!important;margin:10px 0 22px!important}.gift-section h2 em{color:var(--sand)!important}
+.gift-section .gift-lead{font-size:clamp(19px,2vw,24px);line-height:1.4;font-weight:600;margin:0 0 14px;max-width:520px}
+.gift-copy p{color:rgba(255,250,242,.9);font-size:17px;line-height:1.6;max-width:520px;margin:0 0 28px}
+.gift-section .button{background:#fffaf2!important;color:#15110f!important;border-color:#fffaf2!important}
+.gift-section .button:hover{background:var(--sand)!important;border-color:var(--sand)!important;color:#15110f!important}
+.gift-card-face{aspect-ratio:1.6;border-radius:14px;background:linear-gradient(135deg,#15110f,#2b2220);color:#fffaf2;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(18px,3vw,32px);box-shadow:0 30px 50px -24px #0009;transform:rotate(-3deg)}
+.gift-card-face span{font:700 clamp(34px,5vw,64px)/.9 var(--cond);letter-spacing:.02em}
+.gift-card-face b{font:700 clamp(16px,2vw,24px) var(--cond);letter-spacing:.3em;color:var(--sand)}
+.gift-card-face small{font:600 12px var(--cond);letter-spacing:.2em;opacity:.7}
+@media(max-width:800px){.gift-inner{grid-template-columns:1fr}.gift-card-face{transform:none;max-width:420px}}
+
+/* contacts: no icons, plain lines */
+.contact-link>.cta-icon,.contact-link>span:last-child:not(:first-child),.contact-link i{display:none!important}
+.contacts-sign{display:none!important}
+
+/* footer: dressed up */
+.site-footer{padding:clamp(48px,6vw,88px) clamp(20px,5vw,72px) 28px!important;display:block!important}
+.site-footer>div{border-top:0!important}
+.footer-top{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.site-footer .footer-wordmark{font-size:clamp(72px,11vw,170px)!important;line-height:.84!important;display:block!important;color:#fffaf2!important;text-decoration:none}
+.site-footer .footer-wordmark b{font-weight:700;display:block}
+.footer-nav,.footer-info{display:flex;flex-direction:column;gap:12px;padding-top:10px}
+.footer-nav a,.footer-info a,.footer-social a{color:#fffaf2;text-decoration:none;font:600 14px var(--cond);letter-spacing:.14em;text-transform:uppercase;transition:color .2s}
+.footer-nav a:hover,.footer-info a:hover,.footer-social a:hover{color:var(--sand)}
+.footer-info span{font:500 14px var(--cond);letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.footer-info a{margin-top:10px;display:inline-block;border:1px solid rgba(255,250,242,.5);border-radius:999px;padding:12px 20px;align-self:flex-start}
+.footer-info a:hover{background:#fffaf2;color:#15110f}
+.footer-mid{max-width:1280px;margin:clamp(36px,5vw,64px) auto 0;padding:22px 0;border-top:1px solid rgba(255,250,242,.2);border-bottom:1px solid rgba(255,250,242,.2);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.footer-mid>span{font:700 clamp(18px,2.4vw,28px) var(--cond);letter-spacing:.06em;color:var(--sand)}
+.footer-social{display:flex;gap:26px;flex-wrap:wrap}
+.footer-bottom{max-width:1280px;margin:20px auto 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.footer-bottom span,.footer-bottom a{font:500 12px var(--cond);letter-spacing:.16em;opacity:.7;color:#fffaf2;text-decoration:none}
+@media(max-width:800px){.footer-top{grid-template-columns:1fr 1fr}.site-footer .footer-wordmark{grid-column:1/-1}}
+
+/* phones: reviews stand straight (the tilt stays on desktop) */
+@media(max-width:800px){.reviews-section .note,.reviews-section .notes-wall,.reviews-section .notes-board{transform:none!important;rotate:none!important;translate:none!important}}
+button.contact-link{font:700 13px/1.4 var(--cond)!important;letter-spacing:.1em!important;text-transform:uppercase;color:var(--ink)!important}
