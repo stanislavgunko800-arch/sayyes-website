@@ -52,8 +52,11 @@ for key,(en,ka) in COPY.items():put(f'copy.{key}.text',en,ka)
 MG=[('Food','Breakfasts & desserts','Breakfast all day: soft syrniki, choux rings, cheesecake and warm dishes to go with coffee.','საჭმელი','საუზმე და დესერტები','საუზმე მთელი დღე: ნაზი სირნიკები, ხაჭოს რგოლები, ჩიზქეიქი და თბილი კერძები ყავასთან.'),('Hot drinks','Coffee & cocoa','From espresso to a generous latte — coffee to match your mood.','ცხელი სასმელები','ყავა და კაკაო','ესპრესოდან დიდ ლატემდე — ყავა თქვენი განწყობისთვის.'),('Cold drinks','Lemonades & iced coffee','Ice, berries and citrus for a refreshing glass.','ცივი სასმელები','ლიმონათები და ცივი ყავა','ყინული, კენკრა და ციტრუსი — სიგრილე ჭიქაში.'),('Alcohol','Cocktails & wine','Evening light, a beautiful glass and a thoughtfully stocked bar.','ალკოჰოლი','კოქტეილები და ღვინო','საღამოს შუქი, ლამაზი ჭიქა და ყურადღებით შერჩეული ბარი.')]
 for i,(label,title,intro,kl,kt,ki) in enumerate(MG):
  for key,en,ka in [('label',label,kl),('title',title,kt),('intro',intro,ki)]:put(f'menuGroups.{i}.{key}',en,ka)
-MS=[('Desserts','დესერტები'),('Breakfast all day','საუზმე მთელი დღე'),('Coffee','ყავა'),('Tea & sweet comforts','ჩაი და ტკბილი სითბო'),('Coffee & juices','ყავა და წვენები'),('Lemonades & soft drinks','ლიმონათები და გაზიანი სასმელები'),('Wine, prosecco & beer','ღვინო, პროსეკო და ლუდი'),('Cocktails','კოქტეილები')]
-for n,(en,ka) in enumerate(MS):put(f'menuGroups.{n//2}.sections.{n%2}.title',en,ka)
+MS=[('Desserts','დესერტები'),('Breakfast all day','საუზმე მთელი დღე'),('Soups','სუპები'),('Coffee','ყავა'),('Tea & sweet comforts','ჩაი და ტკბილი სითბო'),('Coffee & juices','ყავა და წვენები'),('Lemonades & soft drinks','ლიმონათები და გაზიანი სასმელები'),('Wine, prosecco & beer','ღვინო, პროსეკო და ლუდი'),('Cocktails','კოქტეილები')]
+_n=0
+for _gi,_g in enumerate(SOURCE['menuGroups']):
+ for _si,_s in enumerate(_g['sections']):
+  put(f'menuGroups.{_gi}.sections.{_si}.title',*MS[_n]);_n+=1
 MI=[
 ('Choux ring with cottage cheese','Choux pastry filled with delicate cottage-cheese cream.\nChoose classic or a flavoured version.','ხაჭოს კრემიანი რგოლი','მოხარშული ცომის რგოლი ნაზი ხაჭოს კრემით.\nკლასიკური ან თქვენთვის სასურველი არომატით.'),
 ('Chocolate cookie','A rich chocolate cookie packed with chocolate chips.','შოკოლადის ქუქი','მდიდარი შოკოლადის გემო და შოკოლადის ნატეხები.'),
@@ -264,3 +267,7 @@ pair('Заказать сертификат','Order a gift card','სერტ�
 
 pair('Подарочный сертификат Say Yes','Say Yes gift certificate','Say Yes-ის სასაჩუქრე სერტიფიკატი')
 pair('Подарочный сертификат Say Yes: это подарок','Say Yes gift certificate: this is a gift','Say Yes-ის სასაჩუქრე სერტიფიკატი: ეს საჩუქარია')
+
+pair('Стиль','Style','სტილი')
+for _cat in ['Окрашивание волос','Долговременная завивка волос','Укладка волос','Уход за волосами и кожей головы']:
+ _t=CATALOG[clean(_cat)];pair(_cat+' (от)',_t['en']+' (from)',_t['ka']+' (-დან)')
