@@ -759,3 +759,13 @@ html[lang=ka] h1,html[lang=ka] h2,html[lang=ka] h3{text-transform:none;letter-sp
 .reviews-section .note-more,.reviews-section .notes-more{background:transparent!important;color:#fffaf2!important;border:1px solid rgba(255,250,242,.5)!important;font-family:var(--cond)!important;text-transform:uppercase!important;letter-spacing:.1em!important}
 .reviews-section .note-more:hover,.reviews-section .notes-more:hover{background:#fffaf2!important;color:#15110f!important}
 .reels-videos.reels-one{grid-template-columns:minmax(0,340px);justify-content:center}.reels-one .reel-frame{margin-top:0!important}
+
+/* buttons under the reviews on the dark band: readable */
+.reviews-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.reviews-section .reviews-actions .button{background:transparent!important;color:#fffaf2!important;border:1px solid rgba(255,250,242,.5)!important;box-shadow:none!important}
+.reviews-section .reviews-actions .button:first-child{background:#fffaf2!important;color:#15110f!important;border-color:#fffaf2!important}
+.reviews-section .reviews-actions .button .cta-icon{background:rgba(255,250,242,.16)!important;color:inherit!important}
+.reviews-section .reviews-actions .button:first-child .cta-icon{background:#15110f14!important}
+.reviews-section .reviews-actions .button>span:last-child{background:rgba(255,250,242,.16)!important;color:inherit!important}
+.reviews-section .reviews-actions .button:first-child>span:last-child{background:#15110f14!important}
+.reviews-section .reviews-actions .button:hover{background:#fffaf2!important;color:#15110f!important;border-color:#fffaf2!important}
