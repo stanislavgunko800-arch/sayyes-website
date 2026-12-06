@@ -758,3 +758,4 @@ html[lang=ka] h1,html[lang=ka] h2,html[lang=ka] h3{text-transform:none;letter-sp
 .reviews-section .review-source{color:rgba(255,250,242,.8)!important;border-color:rgba(255,250,242,.35)!important}
 .reviews-section .note-more,.reviews-section .notes-more{background:transparent!important;color:#fffaf2!important;border:1px solid rgba(255,250,242,.5)!important;font-family:var(--cond)!important;text-transform:uppercase!important;letter-spacing:.1em!important}
 .reviews-section .note-more:hover,.reviews-section .notes-more:hover{background:#fffaf2!important;color:#15110f!important}
+.reels-videos.reels-one{grid-template-columns:minmax(0,340px);justify-content:center}.reels-one .reel-frame{margin-top:0!important}

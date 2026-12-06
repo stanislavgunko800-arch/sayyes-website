@@ -26,7 +26,6 @@ SCENES=[
  ('atmosphere','<section id="gallery"','atmosphere','THE SPACE','Ваш новый ритуал'),
  ('team','<section id="story"','team','THE TEAM','Лица Say Yes'),
  ('market','<section id="market"','market','MARKET','Take it home.'),
- ('reviews','<section id="reviews"','reviews','REVIEWS','SAY YES.'),
 ]
 
 def placeholders(d):

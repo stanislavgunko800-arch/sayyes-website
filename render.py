@@ -58,6 +58,7 @@ def service_card(i,v):
  return f'''<div class="service-card reveal"{attrs}>{img(v['image'],v['title'])}<span class="service-number">0{i+1}</span><span class="service-copy"><span>{esc(v['title'])}</span></span>{pop}{full}</div>'''
 services=''.join(service_card(i,v) for i,v in enumerate(d['services']))
 gallery=''.join(f'''<button class="gallery-item reveal" data-gallery="{i}" aria-label="Открыть фото: {esc(v['title'])}">{img(v['image'],v['title'])}<span class="gallery-caption"><span><b>{esc(v['title'])}</b><small>{esc(v['text'])}</small></span><span aria-hidden="true">↗</span></span></button>''' for i,v in enumerate(d['moodGallery']))
+d['products'][0]['image'],d['products'][-1]['image']=d['products'][-1]['image'],d['products'][0]['image']
 products=''.join(f'''<article class="product reveal">{img(v['image'],v['title'])}<div><span class="eyebrow">0{i+1} / market</span><h3>{esc(v['title'])}</h3><p>{esc(v['text'])}</p></div></article>''' for i,v in enumerate(d['products']))
 stories=''.join(f'<article class="story-step reveal"><span class="eyebrow">0{i+1} / {esc(v["year"])}</span><h3>{esc(v["title"])}</h3><p>{esc(v["text"])}</p></article>' for i,v in enumerate(d['story']))
 tabs=''.join(f'<button role="tab" id="tab-{v["id"]}" aria-controls="menu-panel" aria-selected="{str(i==0).lower()}" tabindex="{0 if i==0 else -1}" data-menu="{v["id"]}"><span>{esc(v["label"])}</span><small>0{i+1}</small></button>' for i,v in enumerate(d['menuGroups']))
