@@ -1,0 +1,84 @@
+/* ===== BOOKING-PAGE STYLE =====
+   The same look as the online-booking page in the CRM (/book): cream paper, ink,
+   dusty rose, sand accent, condensed capitals for headings, pill buttons,
+   a full-bleed film as the first screen and a dark band for the people. */
+:root{--ink:#15110f;--paper:#f5f2eb;--porcelain:#fbf9f4;--rose:#9a4c58;--accent:#9a4c58;--sand:#d7bd8f;--cream-2:#ebe6da;--line:#15110f24;--muted:#6b6760;
+ --cond:'Roboto Condensed','Arial Narrow',Arial,sans-serif}
+body{background:var(--paper)}
+.site-header{background:rgba(245,242,235,.86)!important}
+
+/* headings: condensed capitals */
+h1,h2,h3,.footer-wordmark,.eyebrow,.section-meta,.menu-tabs button,.price-sheet h2{font-family:var(--cond)!important;text-transform:uppercase}
+h2{font-weight:700!important;letter-spacing:.01em!important;line-height:.98!important;font-size:clamp(40px,6vw,84px)!important}
+h2 em,.eyebrow{font-style:normal!important;color:var(--rose)!important}
+.eyebrow{letter-spacing:.2em!important;font-weight:600!important}
+.section-meta{letter-spacing:.14em;font-weight:600}
+html[lang=ka] h1,html[lang=ka] h2,html[lang=ka] h3{text-transform:none;letter-spacing:0!important}
+
+/* pill buttons in booking colours */
+.button,.hero-buttons .button,.button.cta-master:not(.button-outline),.button.cta-menu,.contact-link{font-family:var(--cond)!important;text-transform:uppercase;letter-spacing:.1em!important;font-weight:700!important}
+.button:hover,.contact-link:hover{background:var(--rose)!important;border-color:var(--rose)!important;color:#fffaf2!important}
+.mobile-booking{background:var(--ink)!important;color:#f5f2eb!important;font-family:var(--cond);letter-spacing:.1em;text-transform:uppercase}
+
+/* ---------- first screen: full-bleed film ---------- */
+.hero{position:relative!important;display:block!important;min-height:100vh;min-height:100svh;background:#15110f!important;color:#fffaf2;overflow:hidden;padding:0!important}
+.hero-photo{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;aspect-ratio:auto!important;min-height:0!important;max-width:none!important;border-radius:0!important;clip-path:none!important;transform:none!important;z-index:0}
+.hero-photo .hero-image,.hero-photo video{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;border-radius:0!important}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,17,15,.38) 0%,rgba(21,17,15,.08) 34%,rgba(21,17,15,.82) 100%);pointer-events:none}
+.hero-copy{position:relative!important;z-index:2;min-height:100vh!important;min-height:100svh!important;display:flex!important;flex-direction:column;justify-content:flex-end;max-width:1180px;margin:0 auto;padding:110px 24px 52px!important;background:none!important}
+.hero-copy::before,.hero-copy::after{display:none!important}
+.hero h1{font-family:var(--cond)!important;font-weight:700!important;font-size:clamp(84px,15vw,215px)!important;line-height:.86!important;letter-spacing:.01em!important;margin:0!important;color:#fffaf2!important;text-transform:uppercase}
+.hero h1{white-space:nowrap!important}.hero h1 .hero-line{display:inline!important}.hero h1 .hero-line-second{margin:0 0 0 .18em!important}
+.hero-script{font-family:var(--cond)!important;font-size:clamp(18px,2.6vw,30px)!important;letter-spacing:.08em;font-weight:600;color:#fffaf2!important;margin:12px 0 4px!important;position:static!important;transform:none!important}
+.hero-bottom{margin-top:14px!important}
+.hero-bottom>p{color:rgba(255,250,242,.86)!important;max-width:560px;font-size:16px}
+.hero-location{color:rgba(255,250,242,.8)!important;margin-top:26px!important;border:0!important}
+.hero-location a{color:#fffaf2!important}
+.hero-buttons .button,.hero-btn{background:rgba(255,250,242,.12)!important;color:#fffaf2!important;border:1px solid rgba(255,250,242,.5)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-btn *{color:inherit!important}
+.hero-btn.hero-btn-book{background:#fffaf2!important;color:#15110f!important;border-color:#fffaf2!important}
+.hero-btn.hero-btn-book *{color:#15110f!important}
+.hero-btn.hero-btn-book:hover{background:var(--sand)!important;border-color:var(--sand)!important}
+.hero-photo .photo-label{color:#15110f!important;background:#fffaf2!important;position:absolute;top:96px;left:24px;right:auto;bottom:auto;z-index:3}
+.hero-photo .video-toggle{left:auto!important;right:24px!important;bottom:52px!important}
+.hero-stamp,.hero-photo .photo-caption{display:none!important}
+
+/* ---------- sections ---------- */
+.section-pad{padding-top:clamp(64px,9vw,110px)}
+.service-card,.note,.product-card,.film-card{border-radius:6px!important}
+.films-section,.gallery-section,.market{background:var(--paper)!important}
+.coffee-intro,.story-section,.beauty{background:var(--paper)}
+.menu-section{background:var(--porcelain)!important}
+.menu-tabs button{letter-spacing:.08em;font-weight:600}
+.menu-tabs button[aria-selected=true],.menu-tabs button.active{background:var(--ink)!important;color:#f5f2eb!important;border-color:var(--ink)!important}
+
+/* reviews: the dark band, like on the booking page */
+.reviews-section{background:#15110f!important;color:#fffaf2}
+.reviews-section h2,.reviews-section .section-heading p,.reviews-section .section-meta{color:#fffaf2!important}
+.reviews-section h2 em{color:var(--sand)!important}
+.reviews-section .eyebrow{color:var(--sand)!important}
+
+/* reels */
+.reels-section{background:#15110f;color:#fffaf2}
+.reels-section .section-meta{color:rgba(255,250,242,.7)}
+.reels-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:1180px;margin:0 auto}
+.reels-copy h2{color:#fffaf2!important;margin:10px 0 22px!important}.reels-copy h2 em{color:var(--sand)!important}
+.reels-copy p{font-size:18px;line-height:1.6;color:rgba(255,250,242,.82);margin:0 0 28px;max-width:440px}
+.reels-copy .button{background:#fffaf2!important;color:#15110f!important;border-color:#fffaf2!important}
+.reels-copy .button:hover{background:var(--sand)!important;border-color:var(--sand)!important;color:#15110f!important}
+.reels-videos{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.reel-frame{aspect-ratio:9/16;border-radius:6px;overflow:hidden;background:#000}
+.reel-frame:nth-child(2){margin-top:44px}
+.reel-frame video{display:block;width:100%;height:100%;object-fit:cover}
+
+/* contacts and footer */
+.contacts-section{background:var(--cream-2)}
+.site-footer{background:#0d0a09!important;color:#fffaf2!important}.site-footer *{color:inherit}.site-footer .footer-wordmark{color:#fffaf2!important}
+
+@media(max-width:800px){
+ .hero-copy{padding:96px 20px 34px!important}
+ .hero h1{font-size:clamp(88px,27vw,150px)!important;white-space:normal!important}.hero h1 .hero-line{display:block!important}.hero h1 .hero-line-second{margin:0!important}
+ .hero-photo .photo-label{top:84px;right:16px}.hero-photo .video-toggle{right:16px!important;bottom:auto!important;top:128px!important}
+ .reels-layout{grid-template-columns:1fr}.reels-videos{gap:12px}.reel-frame:nth-child(2){margin-top:28px}
+}
+@media(max-width:600px){.hero-buttons{flex-direction:column;align-items:stretch}.hero-buttons .hero-btn{max-width:none!important;width:100%}}

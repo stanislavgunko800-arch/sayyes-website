@@ -190,31 +190,31 @@ for _ru,_en,_ka in [
 
 pair('Оставить отзыв анонимно владелице','Leave an anonymous review for the owner','დატოვეთ ანონიმური შეფასება მფლობელისთვის')
 
+# Reels block and new photo captions
 for _ru,_en,_ka in [
- ('3D-ТУР','3D TOUR','3D ტური'),
+ ('SAY YES / В КАДРЕ','SAY YES / ON CAMERA','SAY YES / კადრში'),
+ ('БЫТЬ СОБОЙ','BE YOURSELF','იყავი საკუთარი თავი'),
+ ('НАСТОЯЩИЕ МОМЕНТЫ','REAL MOMENTS','რეალური მომენტები'),
  ('Загляните','Step','შემოიხედეთ'),
- ('внутрь','inside','შიგნით'),
- ('Вход','Entrance','შესასვლელი'),
- ('Бар и кофе','Bar & coffee','ბარი და ყავა'),
- ('Зона красоты','Beauty zone','სილამაზის ზონა'),
- ('Листайте, чтобы войти','Scroll to step inside','გადაფურცლეთ, რომ შეხვიდეთ'),
- ('3D-тур по салону','3D tour of the salon','სალონის 3D ტური'),
+ ('внутрь.','inside.','შიგნით.'),
+ ('Так проходит день в Say Yes: работа мастеров, кофе за соседним столиком и люди, которые возвращаются снова.','This is a day at Say Yes: our masters at work, coffee at the next table and people who keep coming back.','ასე მიდის დღე Say Yes-ში: ოსტატების მუშაობა, ყავა გვერდით მაგიდასთან და ადამიანები, რომლებიც ისევ და ისევ ბრუნდებიან.'),
+ ('Say Yes: пространство, мастера и гости','Say Yes: the space, the masters and the guests','Say Yes: სივრცე, ოსტატები და სტუმრები'),
+ ('Say Yes: уход и макияж','Say Yes: care and make-up','Say Yes: მოვლა და მაკიაჟი'),
+ ('тёплый бар, чёрный потолок и мягкий свет','a warm bar, black ceiling and soft light','თბილი ბარი, შავი ჭერი და რბილი განათება'),
+ ('стойка с плиткой','the tiled counter','კაფელიანი დახლი'),
+ ('светлая плитка, дерево и живые цветы','light tiles, wood and fresh flowers','ღია კაფელი, ხე და ცოცხალი ყვავილები'),
+ ('кофе с собой','coffee to go','ყავა თან წასაღებად'),
+ ('вход с улицы Костава, меню у двери','the entrance from Kostava street, the menu by the door','შესასვლელი კოსტავას ქუჩიდან, მენიუ კართან'),
+ ('утро за стойкой','morning at the counter','დილა დახლთან'),
+ ('место, где можно поработать с кофе','a place to work with a coffee','ადგილი, სადაც ყავით შეგიძლიათ იმუშაოთ'),
+ ('Мераб Костава, 71','Merab Kostava, 71','მერაბ კოსტავა, 71'),
+ ('колоннада старого дома в Сабуртало','the colonnade of an old house in Saburtalo','ძველი სახლის კოლონადა საბურთალოზე'),
+ ('Открыть фото: тёплый бар, чёрный потолок и мягкий свет','Open photo: a warm bar, black ceiling and soft light','ფოტოს გახსნა: თბილი ბარი, შავი ჭერი და რბილი განათება'),
 ]:pair(_ru,_en,_ka)
-
-pair('Уголок','Corner','კუთხე')
-
+for _ru,_en,_ka in [('бар как сцена','the bar as a stage','ბარი როგორც სცენა')]:pair(_ru,_en,_ka)
 for _ru,_en,_ka in [
- ('ЖИВОЙ УГОЛОК','LIVING CORNER','ცოცხალი კუთხე'),
- ('Как у нас','The way it is','ისე, როგორც'),
- ('на самом деле','at Say Yes','სინამდვილეში'),
- ('Листайте, чтобы заглянуть глубже','Scroll to look deeper','გადაფურცლეთ, რომ უფრო ღრმად ჩაიხედოთ'),
- ('Живой уголок салона','A living corner of the salon','სალონის ცოცხალი კუთხე'),
- ('Фото уголка Say Yes: бочки, полки с подсветкой, бар','Photo of the Say Yes corner: barrels, lit shelves, bar','Say Yes-ის კუთხის ფოტო: კასრები, განათებული თაროები, ბარი'),
-]:pair(_ru,_en,_ka)
-
-for _ru,_en,_ka in [
- ('3D-СКАН','3D SCAN','3D სკანი'),
- ('за кулисы','behind the scenes','კულისებში'),
- ('Листайте: камера войдёт внутрь','Scroll: the camera will step inside','გადაფურცლეთ: კამერა შიგნით შევა'),
- ('3D-скан кухни салона','3D scan of the salon kitchen','სალონის სამზარეულოს 3D სკანი'),
+ ('Открыть фото: Мераб Костава, 71','Open photo: Merab Kostava, 71','ფოტოს გახსნა: მერაბ კოსტავა, 71'),
+ ('Открыть фото: кофе с собой','Open photo: coffee to go','ფოტოს გახსნა: ყავა თან წასაღებად'),
+ ('Открыть фото: стойка с плиткой','Open photo: the tiled counter','ფოტოს გახსნა: კაფელიანი დახლი'),
+ ('Открыть фото: утро за стойкой','Open photo: morning at the counter','ფოტოს გახსნა: დილა დახლთან'),
 ]:pair(_ru,_en,_ka)

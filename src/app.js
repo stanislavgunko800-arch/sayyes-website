@@ -5,7 +5,6 @@ import {initVideos} from './video.js';
 import {initSmoothScroll} from './smooth.js';
 import {initIntro} from './intro.js';
 import {initMagnetic} from './magnetic.js';
-import {initCorner} from './corner.js';
 
 const content=window.SAYYES_CONTENT;
 const ui=window.SAYYES_UI;
@@ -123,7 +122,7 @@ function showGallery(index){
 document.querySelectorAll('[data-gallery]').forEach(button=>button.addEventListener('click',()=>showGallery(Number(button.dataset.gallery))));
 document.querySelectorAll('[data-service]').forEach(button=>button.addEventListener('click',()=>{
  galleryIndex=null;const item=content.services[Number(button.dataset.service)];
- dialogContent.innerHTML=`<div class="detail-layout"><img src="${escape(item.image)}" alt="${escape(item.title)}"><div class="detail-copy"><span class="eyebrow">${escape(t('BEAUTY / SAY YES'))}</span><h2 id="detail-title">${escape(item.title)}</h2><p>${escape(item.text)}</p><p>${escape(t('Консультация бесплатно.'))}</p><a class="button" href="https://dikidi.ru/887914" target="_blank" rel="noopener noreferrer"><span>${escape(t('Выбрать время'))}</span><span aria-hidden="true">↗</span></a></div></div>`;
+ dialogContent.innerHTML=`<div class="detail-layout"><img src="${escape(item.image)}" alt="${escape(item.title)}"><div class="detail-copy"><span class="eyebrow">${escape(t('BEAUTY / SAY YES'))}</span><h2 id="detail-title">${escape(item.title)}</h2><p>${escape(item.text)}</p><p>${escape(t('Консультация бесплатно.'))}</p><a class="button" href="https://2-29-204-103.sslip.io/book" target="_blank" rel="noopener noreferrer"><span>${escape(t('Выбрать время'))}</span><span aria-hidden="true">↗</span></a></div></div>`;
  showDialog();
 }));
 // Services: the whole card opens the full CRM price list (the hover popover is only a teaser).
@@ -169,12 +168,3 @@ const notesBoard=document.querySelector('.notes-board');
 notesBoard?.querySelector('.notes-more')?.addEventListener('click',()=>notesBoard.classList.add('is-open'));
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mobileMenu.hidden){closeMenu();menuToggle.focus();}if(dialog.open&&galleryIndex!==null){if(e.key==='ArrowRight'){e.preventDefault();showGallery(galleryIndex+1);}if(e.key==='ArrowLeft'){e.preventDefault();showGallery(galleryIndex-1);}}});
-
-// 3D-блоки: тяжёлый просмотрщик (three.js) подгружается, только когда секция близко
-for(const [sel,src] of [['[data-tour]','/tour.js'],['[data-scan]','/scan.js']]){
- const el=document.querySelector(sel);
- if(!el)continue;
- const load=()=>{const s=document.createElement('script');s.type='module';s.src=src;document.body.appendChild(s)};
- if('IntersectionObserver' in window){const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();load()}},{rootMargin:'120% 0px'});io.observe(el)}else load();
-}
-initCorner();
