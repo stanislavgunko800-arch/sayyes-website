@@ -854,3 +854,14 @@ button.contact-link{font:700 13px/1.4 var(--cond)!important;letter-spacing:.1em!
 .contacts-copy h2{font-size:clamp(30px,4.4vw,68px)!important;overflow-wrap:anywhere}
 @media(max-width:800px){.contacts-copy h2{font-size:clamp(26px,7.6vw,56px)!important}}
 button.contact-link>span{font:inherit!important;letter-spacing:inherit!important}
+
+/* one type system: condensed capitals for headings and labels, Inter for reading text */
+:root{--display:var(--cond)}
+h1 em,h2 em,h3 em,.scene-title,.scene-title span,.service-copy>span,.service-pop b,.note-mark{font-family:var(--cond)!important}
+h2 em{font-style:normal!important;text-transform:uppercase!important;font-weight:inherit!important;letter-spacing:inherit!important}
+.service-copy>span{font-weight:700!important;text-transform:none}
+html[lang=ka] h2 em{text-transform:none!important}
+.preloader-word i,.preloader-sub,.mobile-menu nav a,.hero-btn .hb-text b,.stat b,.feedback-sheet legend,.pop-more>span{font-family:var(--cond)!important;text-transform:uppercase}
+.mobile-menu nav a{font-weight:700!important;letter-spacing:.04em}
+.stat b{font-weight:700!important}
+html[lang=ka] .mobile-menu nav a,html[lang=ka] .hero-btn .hb-text b,html[lang=ka] .pop-more>span{text-transform:none}
