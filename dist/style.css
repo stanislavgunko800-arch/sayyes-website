@@ -849,3 +849,8 @@ button.contact-link{font:700 13px/1.4 var(--cond)!important;letter-spacing:.1em!
 .gift-photo-1{transform:rotate(-2deg)}
 .gift-photo-2{position:absolute;right:0;bottom:0;transform:rotate(2.5deg);width:68%}
 @media(max-width:800px){.gift-photo-1,.gift-photo-2{transform:none}.gift-photos{padding-bottom:70px}}
+
+/* contacts heading: the long word must fit the column */
+.contacts-copy h2{font-size:clamp(30px,4.4vw,68px)!important;overflow-wrap:anywhere}
+@media(max-width:800px){.contacts-copy h2{font-size:clamp(26px,7.6vw,56px)!important}}
+button.contact-link>span{font:inherit!important;letter-spacing:inherit!important}
