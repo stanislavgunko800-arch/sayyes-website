@@ -747,3 +747,14 @@ html[lang=ka] h1,html[lang=ka] h2,html[lang=ka] h3{text-transform:none;letter-sp
  .reels-layout{grid-template-columns:1fr}.reels-videos{gap:12px}.reel-frame:nth-child(2){margin-top:28px}
 }
 @media(max-width:600px){.hero-buttons{flex-direction:column;align-items:stretch}.hero-buttons .hero-btn{max-width:none!important;width:100%}}
+
+/* reviews as on the booking page: open quotes on the dark band, no paper cards */
+.reviews-section .note,.reviews-section .note.tone-1,.reviews-section .note.tone-3{background:transparent!important;color:#fffaf2!important;border:0!important;border-top:1px solid rgba(255,250,242,.18)!important;border-radius:0!important;box-shadow:none!important;padding:26px 0 20px!important}
+.reviews-section .note:hover{translate:none!important;box-shadow:none!important}
+.reviews-section .note-mark{color:var(--sand)!important}
+.reviews-section .note-text{font-size:clamp(17px,1.5vw,19px)!important;line-height:1.55!important}
+.reviews-section .note-bottom{border-top:0!important}
+.reviews-section .note-bottom b,.reviews-section .note-bottom *{color:#fffaf2}
+.reviews-section .review-source{color:rgba(255,250,242,.8)!important;border-color:rgba(255,250,242,.35)!important}
+.reviews-section .note-more,.reviews-section .notes-more{background:transparent!important;color:#fffaf2!important;border:1px solid rgba(255,250,242,.5)!important;font-family:var(--cond)!important;text-transform:uppercase!important;letter-spacing:.1em!important}
+.reviews-section .note-more:hover,.reviews-section .notes-more:hover{background:#fffaf2!important;color:#15110f!important}
