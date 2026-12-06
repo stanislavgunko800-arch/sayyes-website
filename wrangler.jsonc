@@ -2,6 +2,7 @@
   "name": "sayyes-website",
   "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
+  "kv_namespaces": [{ "binding": "FEEDBACK", "id": "055e155d579e4afd84f820e25570999d" }],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
