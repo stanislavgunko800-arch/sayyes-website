@@ -261,3 +261,6 @@ pair('сертификат.','card.','სერტიფიკატი.')
 pair('Идеальная идея подарка: сертификат Say Yes для себя или для близких.','The perfect gift idea: a Say Yes gift certificate, for yourself or your loved ones.','იდეალური საჩუქარი: Say Yes-ის სასაჩუქრე სერტიფიკატი საკუთარი თავისთვის ან საყვარელი ადამიანებისთვის.')
 pair('Можно оформить онлайн или в студии. Им можно оплатить не только услуги, но и подарки, уход за волосами и напитки в нашем баре.','Available online or in our studio. It can be used not only for services, but also for gifts, hair care products and drinks at our bar.','შეგიძლიათ შეიძინოთ ონლაინ ან ჩვენს სტუდიაში. მისით შეიძლება არა მხოლოდ მომსახურების, არამედ საჩუქრების, თმის მოვლის საშუალებებისა და ბარის სასმელების გადახდაც.')
 pair('Заказать сертификат','Order a gift card','სერტიფიკატის შეკვეთა')
+
+pair('Подарочный сертификат Say Yes','Say Yes gift certificate','Say Yes-ის სასაჩუქრე სერტიფიკატი')
+pair('Подарочный сертификат Say Yes: это подарок','Say Yes gift certificate: this is a gift','Say Yes-ის სასაჩუქრე სერტიფიკატი: ეს საჩუქარია')

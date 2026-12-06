@@ -844,3 +844,8 @@ html[lang=ka] .founder-copy blockquote{text-transform:none}
 /* phones: reviews stand straight (the tilt stays on desktop) */
 @media(max-width:800px){.reviews-section .note,.reviews-section .notes-wall,.reviews-section .notes-board{transform:none!important;rotate:none!important;translate:none!important}}
 button.contact-link{font:700 13px/1.4 var(--cond)!important;letter-spacing:.1em!important;text-transform:uppercase;color:var(--ink)!important}
+.gift-photos{position:relative;padding:0 0 clamp(40px,7vw,90px)}
+.gift-photo{display:block;width:78%;height:auto;border-radius:8px;box-shadow:0 30px 50px -24px #000a;object-fit:cover}
+.gift-photo-1{transform:rotate(-2deg)}
+.gift-photo-2{position:absolute;right:0;bottom:0;transform:rotate(2.5deg);width:68%}
+@media(max-width:800px){.gift-photo-1,.gift-photo-2{transform:none}.gift-photos{padding-bottom:70px}}
