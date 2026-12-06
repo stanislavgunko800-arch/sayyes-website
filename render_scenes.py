@@ -20,10 +20,8 @@ def _find(name):
 
 # slot -> (insert before, placeholder key, chip, title, tone)
 SCENES=[
- ('services','<section id="about"','services','BEAUTY','Всё для вас'),
- ('coffee','<section id="coffee"','coffee','COFFEE & BAR','Take yours.'),
+ ('coffee','<section id="coffee"','coffee','COFFEE & BAR','Take a pause.'),
  ('menu','<section id="menu"','menu','THE MENU','Что сегодня в меню?'),
- ('atmosphere','<section id="gallery"','atmosphere','THE SPACE','Ваш новый ритуал'),
  ('team','<section id="story"','team','THE TEAM','Лица Say Yes'),
  ('market','<section id="market"','market','MARKET','Take it home.'),
 ]

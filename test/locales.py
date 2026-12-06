@@ -38,14 +38,14 @@ for lang in ['ru','ka','en']:
    assert any(a.get('id')==attrs['href'][1:] for _,a in page.attrs),attrs
  js=(folder/'content.js').read_text();data=json.loads(js.split('window.SAYYES_CONTENT=',1)[1].split(';\nwindow.SAYYES_UI=')[0])
  items=[v for g in data['menu'] for sec in g['sections'] for v in sec['items']]
- assert len(items)==32 and [x['price'] for x in items]==original_prices
+ assert len(items)==len(original_prices) and [x['price'] for x in items]==original_prices
  assert len(data['services'])==6 and len(data['gallery'])==6
  assert all(x['name'] and x['description'] for x in items)
  if lang!='ru':
   public=' '.join(page.text)+' '.join(v for _,a in page.attrs for k,v in a.items() if k in ['alt','aria-label'])+' '.join(values(data))
   assert not re.search('[А-Яа-яЁё]',public.replace('Русский','')),re.findall('[А-Яа-яЁё][^<>]{0,50}',public)
  assert 'mood-game' not in s and 'game-start' not in s
- print('PASS:',lang,'— complete translated page, 32 menu items, preserved prices, locale links and local resources')
+ print('PASS:',lang,'— complete translated page, all menu items, preserved prices, locale links and local resources')
 assert 'game-token' not in (ROOT/'dist/app.js').read_text()
 assert '.game-' not in (ROOT/'dist/style.css').read_text()
 assert '#8c3c35' not in (ROOT/'dist/style.css').read_text()

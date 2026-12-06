@@ -49,10 +49,10 @@ COPY={
 'market':('Keep the salon feeling going at home, with carefully selected products and expert guidance.','გააგრძელეთ სალონის მოვლა სახლში — ყურადღებით შერჩეული საშუალებებითა და პროფესიონალური რჩევებით.'),
 'contacts':('Message us, book a service or leave a review on Google Maps.\nConsultations are free.','მოგვწერეთ, ჩაეწერეთ მომსახურებაზე ან დატოვეთ შეფასება Google Maps-ზე.\nკონსულტაცია უფასოა.')}
 for key,(en,ka) in COPY.items():put(f'copy.{key}.text',en,ka)
-MG=[('Food','Breakfasts & desserts','Soft syrniki, choux rings, cheesecake and warm dishes to go with coffee.','საჭმელი','საუზმე და დესერტები','ნაზი სირნიკები, ხაჭოს რგოლები, ჩიზქეიქი და თბილი კერძები ყავასთან.'),('Hot drinks','Coffee & cocoa','From espresso to a generous latte — coffee to match your mood.','ცხელი სასმელები','ყავა და კაკაო','ესპრესოდან დიდ ლატემდე — ყავა თქვენი განწყობისთვის.'),('Cold drinks','Lemonades & iced coffee','Ice, berries and citrus for a refreshing glass.','ცივი სასმელები','ლიმონათები და ცივი ყავა','ყინული, კენკრა და ციტრუსი — სიგრილე ჭიქაში.'),('Alcohol','Cocktails & wine','Evening light, a beautiful glass and a thoughtfully stocked bar.','ალკოჰოლი','კოქტეილები და ღვინო','საღამოს შუქი, ლამაზი ჭიქა და ყურადღებით შერჩეული ბარი.')]
+MG=[('Food','Breakfasts & desserts','Breakfast all day: soft syrniki, choux rings, cheesecake and warm dishes to go with coffee.','საჭმელი','საუზმე და დესერტები','საუზმე მთელი დღე: ნაზი სირნიკები, ხაჭოს რგოლები, ჩიზქეიქი და თბილი კერძები ყავასთან.'),('Hot drinks','Coffee & cocoa','From espresso to a generous latte — coffee to match your mood.','ცხელი სასმელები','ყავა და კაკაო','ესპრესოდან დიდ ლატემდე — ყავა თქვენი განწყობისთვის.'),('Cold drinks','Lemonades & iced coffee','Ice, berries and citrus for a refreshing glass.','ცივი სასმელები','ლიმონათები და ცივი ყავა','ყინული, კენკრა და ციტრუსი — სიგრილე ჭიქაში.'),('Alcohol','Cocktails & wine','Evening light, a beautiful glass and a thoughtfully stocked bar.','ალკოჰოლი','კოქტეილები და ღვინო','საღამოს შუქი, ლამაზი ჭიქა და ყურადღებით შერჩეული ბარი.')]
 for i,(label,title,intro,kl,kt,ki) in enumerate(MG):
  for key,en,ka in [('label',label,kl),('title',title,kt),('intro',intro,ki)]:put(f'menuGroups.{i}.{key}',en,ka)
-MS=[('Desserts','დესერტები'),('Breakfasts & warm dishes','საუზმე და თბილი კერძები'),('Coffee','ყავა'),('Tea & sweet comforts','ჩაი და ტკბილი სითბო'),('Coffee & juices','ყავა და წვენები'),('Lemonades & soft drinks','ლიმონათები და გაზიანი სასმელები'),('Wine, prosecco & beer','ღვინო, პროსეკო და ლუდი'),('Cocktails','კოქტეილები')]
+MS=[('Desserts','დესერტები'),('Breakfast all day','საუზმე მთელი დღე'),('Coffee','ყავა'),('Tea & sweet comforts','ჩაი და ტკბილი სითბო'),('Coffee & juices','ყავა და წვენები'),('Lemonades & soft drinks','ლიმონათები და გაზიანი სასმელები'),('Wine, prosecco & beer','ღვინო, პროსეკო და ლუდი'),('Cocktails','კოქტეილები')]
 for n,(en,ka) in enumerate(MS):put(f'menuGroups.{n//2}.sections.{n%2}.title',en,ka)
 MI=[
 ('Choux ring with cottage cheese','Choux pastry filled with delicate cottage-cheese cream.\nChoose classic or a flavoured version.','ხაჭოს კრემიანი რგოლი','მოხარშული ცომის რგოლი ნაზი ხაჭოს კრემით.\nკლასიკური ან თქვენთვის სასურველი არომატით.'),
@@ -87,12 +87,32 @@ MI=[
 ('French 75','Gin, sparkling wine, lemon juice and a touch of sweetness.','French 75','ჯინი, ცქრიალა ღვინო, ლიმონის წვენი და მსუბუქი სიტკბო.'),
 ('Gin Tonic','The classic pairing of gin and tonic.','ჯინ-ტონიკი','ჯინისა და ტონიკის კლასიკური შეხამება.'),
 ('Negroni / Bellini','Italian bittersweetness or a light, fruity cocktail.','Negroni / Bellini','იტალიური მომწარო გემო ან მსუბუქი ხილის კოქტეილი.')]
-index=0
+MENU_NEW={
+'Сырники':('Syrniki','Three tender cottage-cheese pancakes with sour cream and homemade jam or condensed milk.\nChoose classic or dried apricot.','სირნიკები','სამი ნაზი ხაჭოს ბლინი არაჟნითა და სახლში მომზადებული მურაბით ან შესქელებული რძით.\nკლასიკური ან გარგარის ჩირით.'),
+'Блины':('Crêpes','Filled with cottage cheese or chicken.\nServed with sour cream.','ბლინები','ხაჭოთი ან ქათმით.\nმიირთმევა არაჟანთან ერთად.'),
+'Борщ':('Borscht','Classic beetroot soup, served hot.','ბორში','კლასიკური ჭარხლის სუპი, ცხელად მიირთმევა.'),
+'Irish coffee':('Irish coffee','Coffee with Irish whiskey.','ირლანდიური ყავა','ყავა ირლანდიური ვისკით.'),
+'Baileys coffee':('Baileys coffee','Coffee with Baileys liqueur.','Baileys ყავა','ყავა Baileys-ის ლიქიორით.'),
+'Травяной чай':('Herbal tea','A fragrant herbal blend.','მცენარეული ჩაი','არომატული მცენარეული ნაზავი.'),
+'Эрл грей':('Earl Grey','Classic black tea with bergamot.','ერლ გრეი','კლასიკური შავი ჩაი ბერგამოტით.'),
+'Соки в ассортименте':('Juices','Packaged juices, several flavours.','წვენები ასორტიმენტში','შეფუთული წვენები, რამდენიმე გემო.'),
+'Coca-Cola, Sprite, Schweppes':('Coca-Cola, Sprite, Schweppes','Classic or Zero, Sprite, Schweppes tonic.','Coca-Cola, Sprite, Schweppes','კლასიკური ან Zero, Sprite, Schweppes ტონიკი.'),
+'Red Bull':('Red Bull','Energy drink.','Red Bull','ენერგეტიკული სასმელი.'),
+'Газированная вода':('Sparkling water','Sparkling mineral water.','გაზიანი წყალი','გაზიანი მინერალური წყალი.'),
+'Негрони':('Negroni','Italian bittersweetness: gin, vermouth and bitter.','Negroni','იტალიური მომწარო გემო: ჯინი, ვერმუტი და ბიტერი.'),
+'Беллини':('Bellini','A light, fruity cocktail with prosecco.','Bellini','მსუბუქი ხილის კოქტეილი პროსეკოთი.'),
+'Heineken / Corona':('Heineken / Corona Extra','Beer, 330 ml.','Heineken / Corona Extra','ლუდი, 330 მლ.'),
+'Вино 180 мл':('Wine, 180 ml','White dry or semi-sweet; red dry or semi-sweet.','ღვინო, 180 მლ','თეთრი მშრალი ან ნახევრად ტკბილი; წითელი მშრალი ან ნახევრად ტკბილი.'),
+'Просекко D.O.C.':('Prosecco D.O.C.','Extra Dry, 150 ml, or a 750 ml bottle of Extra Dry.','პროსეკო D.O.C.','Extra Dry, 150 მლ, ან Extra Dry-ის 750 მლ ბოთლი.'),
+}
+OLD_NAMES=['Творожное колечко', 'Кукис', 'Финиковые конфеты', 'Сырники', 'Блины', 'Mac & cheese', 'Тыквенный суп с креветками', 'Эспрессо / двойной', 'Американо', 'Капучино', 'Латте', 'Flat White', 'Irish / Baileys coffee', 'Сезонный чай', 'Травяной / Эрл грей', 'Какао / горячий шоколад', 'Эспрессо тоник', 'Холодный американо', 'Холодный латте', 'Кофе с мороженым', 'Свежевыжатый сок', 'Лимонад', 'Молочный коктейль', 'Coca-Cola / Sprite', 'Schweppes / Red Bull', 'Вино 180 мл', 'Просекко D.O.C.', 'Heineken / Corona Extra', 'Aperol Spritz', 'French 75', 'Gin Tonic', 'Negroni / Bellini']
+MIN=dict(zip(OLD_NAMES,MI))
+MIN.update(MENU_NEW)
 for gi,g in enumerate(SOURCE['menuGroups']):
  for si,section in enumerate(g['sections']):
   for ii,item in enumerate(section['items']):
-   name,desc,kn,kd=MI[index];put(f'menuGroups.{gi}.sections.{si}.items.{ii}.name',name,kn);put(f'menuGroups.{gi}.sections.{si}.items.{ii}.description',desc,kd);index+=1
-assert index==32
+   name,desc,kn,kd=MIN[item['name']];put(f'menuGroups.{gi}.sections.{si}.items.{ii}.name',name,kn);put(f'menuGroups.{gi}.sections.{si}.items.{ii}.description',desc,kd)
+
 STATIC=[
 ('Say Yes — Beauty · Coffee · Bar, Тбилиси','Say Yes — Beauty · Coffee · Bar, Tbilisi','Say Yes — სილამაზე · ყავა · ბარი, თბილისი'),
 ('К содержимому','Skip to content','შინაარსზე გადასვლა'),('Say Yes — на главную','Say Yes — home','Say Yes — მთავარი'),('Основная навигация','Main navigation','მთავარი ნავიგაცია'),
@@ -218,3 +238,6 @@ for _ru,_en,_ka in [
  ('Открыть фото: стойка с плиткой','Open photo: the tiled counter','ფოტოს გახსნა: კაფელიანი დახლი'),
  ('Открыть фото: утро за стойкой','Open photo: morning at the counter','ფოტოს გახსნა: დილა დახლთან'),
 ]:pair(_ru,_en,_ka)
+
+pair('место, куда вы захотите возвращаться','a place you will want to come back to','ადგილი, სადაც დაბრუნება მოგინდებათ')
+pair('Take a pause.','Take a pause.','დაისვენეთ.')
