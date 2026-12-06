@@ -241,3 +241,10 @@ for _ru,_en,_ka in [
 
 pair('место, куда вы захотите возвращаться','a place you will want to come back to','ადგილი, სადაც დაბრუნება მოგინდებათ')
 pair('Take a pause.','Take a pause.','დაისვენეთ.')
+
+# "from" prices in the service lists
+import json as _json
+for _s in _json.load(open(ROOT/'services-crm.json',encoding='utf8')):
+ for _g in _s['groups']:
+  for _i in _g['items']:
+   if _i['price']>0:pair(f"от {_i['price']} gel",f"from {_i['price']} gel",f"{_i['price']} gel-დან")

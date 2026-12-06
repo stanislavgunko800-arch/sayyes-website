@@ -597,13 +597,13 @@
     "items": [
      {
       "name": "Стрижка детская (мальчик 4–8 лет)",
-      "price": 50,
+      "price": 60,
       "minutes": 60,
       "main": true
      },
      {
       "name": "Стрижка детская (девочка 4–8 лет)",
-      "price": 50,
+      "price": 60,
       "minutes": 75,
       "main": true
      },

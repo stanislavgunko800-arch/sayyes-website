@@ -38,8 +38,13 @@ ICONS=['<circle cx="6" cy="6.5" r="2.6"/><circle cx="6" cy="17.5" r="2.6"/><path
 pet='<div class="about-facts">'+''.join(f'<article class="info-card info-{k} reveal"><span class="info-icon" aria-hidden="true">'+_svg(ICONS[i])+'</span><h3>'+esc(v['label'])+'</h3><p>'+esc(v['text'])+'</p></article>' for i,(k,v) in enumerate(zip(['team','place','promise','pet'],d['highlights'])))+'</div>'
 features=''
 CRM=json.load(open(root/'services-crm.json',encoding='utf8')) if (root/'services-crm.json').exists() else []
-def _price(item):
+FROM_ITEMS={'Стрижка женская','Стрижка кудрявых волос','Мужская стрижка','Комплекс: натуральный мужской маникюр','Тотальный блонд (полное обесцвечивание)','Частичное окрашивание','Окрашивание прядей цветным баллончиком'}
+FROM_CATS={'Окрашивание волос','Долговременная завивка волос','Укладка волос','Уход за волосами и кожей головы'}
+FROM_PRICES=set()
+def _price(item,cat=''):
  p=item['price']
+ if p>0 and (item['name'] in FROM_ITEMS or cat in FROM_CATS):
+  FROM_PRICES.add(p);return f'от {p} gel'
  if p==0:return 'бесплатно' if item['name'].startswith('Консультация') else 'по запросу'
  return f'{p} gel'
 def _range(group):
@@ -52,7 +57,7 @@ def service_card(i,v):
  if crm:
   rows=''.join(f'<li><span>{esc(g["category"])}</span><em>{_range(g)}</em></li>' for g in crm['groups'])
   pop=f'<div class="service-pop" aria-hidden="true"><b>{esc(v["title"])}</b><ul>{rows}</ul><span class="pop-more"><span>Все услуги и цены</span> ↗</span></div>'
-  sections=''.join('<section>'+(f'<h3>{esc(g["category"])}</h3>' if len(crm['groups'])>1 else '')+'<ul>'+''.join(f'<li{" class=is-main" if it["main"] else ""}><span>{esc(it["name"])}</span><b>{_price(it)}</b></li>' for it in g['items'])+'</ul></section>' for g in crm['groups'])
+  sections=''.join('<section>'+(f'<h3>{esc(g["category"])}</h3>' if len(crm['groups'])>1 else '')+'<ul>'+''.join(f'<li{" class=is-main" if it["main"] else ""}><span>{esc(it["name"])}</span><b>{_price(it,g["category"])}</b></li>' for it in g['items'])+'</ul></section>' for g in crm['groups'])
   full=f'<div class="service-full" hidden><h2 id="price-title">{esc(v["title"])}</h2>{sections}<p class="price-note">Консультация бесплатно · Цены в грузинских лари · GEL</p>{cta("Записаться")}</div>'
  attrs=' tabindex="0" role="button" aria-haspopup="dialog"' if crm else ''
  return f'''<div class="service-card reveal"{attrs}>{img(v['image'],v['title'])}<span class="service-number">0{i+1}</span><span class="service-copy"><span>{esc(v['title'])}</span></span>{pop}{full}</div>'''
