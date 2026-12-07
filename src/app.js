@@ -99,7 +99,7 @@ function setMenu(id){
  const group=content.menu.find(g=>g.id===id);if(!group)return;
  for(const tab of menuTabs){const selected=tab.dataset.menu===id;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;}
  menuPanel.setAttribute('aria-labelledby','tab-'+id);
- menuPanel.innerHTML=group.sections.map(section=>`<section class="menu-category"><h3>${escape(section.title)}</h3><div class="menu-items">${section.items.map(item=>`<article class="menu-item">${group.showImages&&item.image?`<img src="${escape(item.image)}" alt="${escape(item.name)}" loading="lazy" decoding="async">`:''}<div class="menu-item-copy"><div class="menu-item-title"><h4>${escape(item.name)}</h4><strong>${escape(item.price)}</strong></div><p>${escape(item.description)}</p></div></article>`).join('')}</div></section>`).join('');
+ menuPanel.innerHTML=group.sections.map(section=>`<section class="menu-category"><h3>${escape(section.title)}</h3><div class="menu-items">${section.items.map(item=>`<article class="menu-item">${group.showImages&&item.image?`<img src="${escape(item.image)}" alt="${escape(item.name)}" loading="lazy" decoding="async">`:''}<div class="menu-item-copy"><div class="menu-item-title"><h4>${escape(item.name)}</h4><strong>${escape(item.price)}</strong></div><p>${escape(item.description)}</p>${(item.nutrition||[]).map(n=>`<p class="menu-kbju">${escape(n)}</p>`).join('')}</div></article>`).join('')}</div></section>`).join('');
  if(!reduced.matches)gsap.from(menuPanel.querySelectorAll('.menu-item'),{y:18,opacity:0,duration:.55,stagger:.04,ease:'power3.out',clearProps:'transform,opacity'});
  document.dispatchEvent(new Event('sayyes:layout'));
  updateScroll();

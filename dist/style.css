@@ -872,3 +872,5 @@ html[lang=ka] .mobile-menu nav a,html[lang=ka] .hero-btn .hb-text b,html[lang=ka
 .gallery-caption small{font-family:Helvetica,Arial,sans-serif!important;font-weight:400!important;font-size:clamp(15px,1.45vw,22px)!important;line-height:1.7!important;letter-spacing:0!important;max-width:none!important;margin-top:6px!important;color:rgba(255,255,255,.78)!important}
 html:not([lang=ka]) .gallery-caption small::first-letter{text-transform:uppercase!important}
 @media(max-width:800px){.gallery-caption b{font-size:21px!important}.gallery-caption small{display:block!important;font-size:15px!important}}
+
+.menu-item-copy p.menu-kbju{font-size:12px!important;line-height:1.45!important;color:var(--muted)!important;opacity:.85;margin-top:6px!important}
