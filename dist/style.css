@@ -667,7 +667,7 @@ button.contact-link{background:none;border:0;border-bottom:1px solid var(--line)
    The same look as the online-booking page in the CRM (/book): cream paper, ink,
    dusty rose, sand accent, condensed capitals for headings, pill buttons,
    a full-bleed film as the first screen and a dark band for the people. */
-:root{--ink:#15110f;--paper:#f5f2eb;--porcelain:#fbf9f4;--rose:#9a4c58;--accent:#9a4c58;--sand:#d7bd8f;--cream-2:#ebe6da;--line:#15110f24;--muted:#6b6760;
+:root{--ink:#15110f;--paper:#f5f2eb;--porcelain:#fbf9f4;--rose:#7a1f3a;--accent:#7a1f3a;--sand:#d7bd8f;--cream-2:#ebe6da;--line:#15110f24;--muted:#6b6760;
  --cond:'Roboto Condensed','Arial Narrow',Arial,sans-serif}
 body{background:var(--paper)}
 .site-header{background:rgba(245,242,235,.86)!important}
