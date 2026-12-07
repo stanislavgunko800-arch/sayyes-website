@@ -28,6 +28,7 @@ def hero_btn(title,sub,href,icon,cls,new):
 WA='https://wa.me/995593616989';TG='https://t.me/say_yes_beauty'
 WA_ICON=_svg('<path d="M4 20l1.2-4A8 8 0 1 1 8 18.8L4 20z"/><path d="M9 9.5c.3 2 2.5 4.2 5 5l1.2-1.2-1.8-1-.8.7c-.8-.4-1.5-1.1-1.9-1.9l.7-.8-1-1.8L9 9.5z"/>')
 PHOTOS={'bar':'/photos/bar.webp','bar-guest':'/photos/bar-guest.webp','counter':'/photos/counter.webp','counter-guest':'/photos/counter-guest.webp','entrance':'/photos/entrance.webp','street':'/photos/street.webp'}
+mapping['/photos/borsch.webp']='/photos/borsch.webp'
 for _v in PHOTOS.values():mapping[_v]=_v
 d['copy']['contacts']['image']=PHOTOS['entrance']
 intro_images=[PHOTOS['counter'],PHOTOS['bar-guest'],d['menuIntro']['images'][2]]
