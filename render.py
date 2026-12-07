@@ -29,8 +29,6 @@ WA='https://wa.me/995593616989';TG='https://t.me/say_yes_beauty'
 WA_ICON=_svg('<path d="M4 20l1.2-4A8 8 0 1 1 8 18.8L4 20z"/><path d="M9 9.5c.3 2 2.5 4.2 5 5l1.2-1.2-1.8-1-.8.7c-.8-.4-1.5-1.1-1.9-1.9l.7-.8-1-1.8L9 9.5z"/>')
 PHOTOS={'bar':'/photos/bar.webp','bar-guest':'/photos/bar-guest.webp','counter':'/photos/counter.webp','counter-guest':'/photos/counter-guest.webp','entrance':'/photos/entrance.webp','street':'/photos/street.webp'}
 for _v in PHOTOS.values():mapping[_v]=_v
-for _i,(_k,_t,_x) in enumerate([('bar','бар как сцена','тёплый бар, чёрный потолок и мягкий свет'),('counter','стойка с плиткой','светлая плитка, дерево и живые цветы'),('entrance','кофе с собой','вход с улицы Костава, меню у двери'),('bar-guest','утро за стойкой','место, где можно поработать с кофе'),('street','Мераб Костава, 71','колоннада старого дома в Сабуртало')]):
- d['moodGallery'][_i]={'title':_t,'text':_x,'image':PHOTOS[_k]}
 d['copy']['contacts']['image']=PHOTOS['entrance']
 intro_images=[PHOTOS['counter'],PHOTOS['bar-guest'],d['menuIntro']['images'][2]]
 PET_DOG='<img class="maltipoo" src="/pet/maltipoo-cutout.png" alt="Собачка породы мальтипу" width="276" height="480" loading="lazy" decoding="async">'
