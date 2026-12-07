@@ -865,3 +865,11 @@ html[lang=ka] h2 em{text-transform:none!important}
 .mobile-menu nav a{font-weight:700!important;letter-spacing:.04em}
 .stat b{font-weight:700!important}
 html[lang=ka] .mobile-menu nav a,html[lang=ka] .hero-btn .hb-text b,html[lang=ka] .pop-more>span{text-transform:none}
+
+/* gallery captions: as in the reference screenshots */
+.gallery-caption{left:clamp(16px,2.4vw,26px)!important;right:clamp(16px,2.4vw,26px)!important;bottom:clamp(16px,2.4vw,28px)!important}
+.gallery-caption b{font-family:'Arial Narrow','Helvetica Neue Condensed','Roboto Condensed',Arial,sans-serif!important;font-stretch:condensed;font-weight:700!important;font-size:clamp(20px,1.9vw,30px)!important;line-height:1.1!important;letter-spacing:-.015em!important;text-transform:uppercase!important;color:#fff}
+.gallery-caption small{font-family:Helvetica,Arial,sans-serif!important;font-weight:400!important;font-size:clamp(15px,1.45vw,22px)!important;line-height:1.7!important;letter-spacing:0!important;max-width:none!important;margin-top:6px!important;color:rgba(255,255,255,.78)!important}
+html .gallery-caption small::first-letter,html .gallery-caption b::first-letter{text-transform:none!important}
+.gallery-caption b::first-letter{text-transform:uppercase!important}
+@media(max-width:800px){.gallery-caption b{font-size:21px!important}.gallery-caption small{display:block!important;font-size:15px!important}}
