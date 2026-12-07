@@ -209,3 +209,24 @@ html:not([lang=ka]) .gallery-caption small::first-letter{text-transform:uppercas
 @media(max-width:800px){.gallery-caption b{font-size:21px!important}.gallery-caption small{display:block!important;font-size:15px!important}}
 
 .menu-item-copy p.menu-kbju{font-size:12px!important;line-height:1.45!important;color:var(--muted)!important;opacity:.85;margin-top:6px!important}
+
+/* phones: compact header button; opening hours move from over the video to the address line */
+.hero-hours-mobile{display:none}
+@media(max-width:800px){
+ .photo-label{display:none!important}
+ .hero-location{flex-wrap:wrap;row-gap:6px!important}
+ .hero-location .hero-hours-mobile{display:block;order:3;width:100%}
+ .site-header .header-actions .button-small{justify-content:center!important;align-items:center!important;text-align:center;gap:0!important;min-width:0!important;padding:0 16px!important;height:42px!important;min-height:42px!important;font-size:12px!important;letter-spacing:.05em!important;line-height:1!important}
+ .site-header .header-actions .button-small .cta-icon,.site-header .header-actions .button-small>span:last-child{display:none!important}
+}
+@media(max-width:800px){.site-header .header-contact{width:42px!important;height:42px!important;min-width:42px!important;padding:0!important;display:grid!important;place-items:center}}
+/* gallery intro was almost invisible on the light background */
+#gallery .section-heading p{color:var(--muted)!important}
+#gallery .section-meta,#gallery .section-meta span:first-child{color:var(--ink)!important}
+@media(max-width:800px){
+ .section-meta>span:only-child{white-space:nowrap}
+ .service-card .service-copy{left:8px!important;right:8px!important;width:auto!important;max-width:calc(100% - 16px)!important}
+}
+@media(max-width:600px){html[lang=ka] main h2,html[lang=ka] .contacts-copy h2{font-size:7.6vw!important;overflow-wrap:anywhere}}
+@media(max-width:800px){.site-header .header-actions .button-small{width:auto!important;max-width:none!important;flex:none!important}}
+@media(max-width:360px){.site-header{gap:8px!important;padding-left:4%!important;padding-right:4%!important}.site-header .header-actions{gap:4px!important}.site-header .header-actions .button-small{padding:0 11px!important;font-size:11px!important;letter-spacing:.02em!important}.site-header .header-contact{width:36px!important;height:36px!important;min-width:36px!important}#reviews h2{font-size:8.4vw!important}}
