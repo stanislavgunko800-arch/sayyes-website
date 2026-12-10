@@ -262,7 +262,7 @@
           ]
         },
         {
-          "title": "Чай и сладкое тепло",
+          "title": "Чай",
           "items": [
             {
               "name": "Сезонный чай",
@@ -353,12 +353,6 @@
               "image": "/images/generated-berry-lemonade.jpg"
             },
             {
-              "name": "Молочный коктейль",
-              "description": "Нежный молочный напиток с мороженым.",
-              "price": "15 gel",
-              "image": "/images/generated-berry-lemonade.jpg"
-            },
-            {
               "name": "Coca-Cola, Sprite, Schweppes",
               "description": "Classic или Zero, Sprite, тоник Schweppes.",
               "price": "4,50 gel",
@@ -435,13 +429,13 @@
               "image": null
             },
             {
-              "name": "Негрони",
+              "name": "Negroni",
               "description": "Итальянская горчинка: джин, вермут и биттер.",
               "price": "20 gel",
               "image": null
             },
             {
-              "name": "Беллини",
+              "name": "Bellini",
               "description": "Лёгкий фруктовый коктейль с просекко.",
               "price": "20 gel",
               "image": null

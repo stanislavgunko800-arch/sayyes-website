@@ -43,6 +43,9 @@ const sectionObserver=new IntersectionObserver(entries=>{
 },{rootMargin:'-15% 0px -65% 0px'});
 document.querySelectorAll('main section[id]').forEach(el=>sectionObserver.observe(el));
 
+// Short words (1-2 letters) never hang at the end of a line in the feature list.
+document.querySelectorAll('.tag span').forEach(el=>{el.textContent=el.textContent.replace(/(^|\s)([^\s]{1,2})\s+/gu,'$1$2\u00a0');});
+
 // Phones: the language switch lives in the menu (one-row header) and the header
 // tucks away while reading downwards, returning as soon as the user scrolls up.
 const phone=matchMedia('(max-width: 600px)');
